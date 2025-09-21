@@ -30,10 +30,10 @@ In this project we have tried mainly two algorithms YOLOv8n and ViT for classifi
 
 ## Our Result
 ### 1. Performance of yolov8.
-![Result](result/Screenshot from 2024-04-22 22-20-13.png)
-![Result](result/Screenshot from 2024-04-22 22-20-21.png) 
-![Result](result/Screenshot from 2024-05-08 12-15-32.png)
-![Result](result/Screenshot from 2024-05-08 12-32-11.png)
+![Result](result/"Screenshot from 2024-04-22 22-20-13.png")
+![Result](result/"Screenshot from 2024-04-22 22-20-21.png") 
+![Result](result/"Screenshot from 2024-05-08 12-15-32.png")
+![Result](result/"Screenshot from 2024-05-08 12-32-11.png")
 
 ### 2. Train Accuracy
 ![train_accuracy](result/train_accuracy.png)
